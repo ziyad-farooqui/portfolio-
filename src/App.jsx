@@ -1,10 +1,10 @@
 import React from 'react'
-import Page from './page/page'
+import Homepageheader from './home page/Homepageheader'
 
 const App = () => {
   return (
-    <>
-     <Page/>
+    <>  
+      <Homepageheader/>
     </>
   )
 }
